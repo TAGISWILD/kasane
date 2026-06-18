@@ -1,3 +1,5 @@
+> Fork note: this is TAGISWILD's fork of `Yus314/kasane`, kept for reference and exploration. Upstream documentation continues below.
+
 # Kasane
 
 Kakoune handles editing. Kasane rebuilds the rendering pipeline — terminal or GPU — and opens the full UI to extension: splits, image display, workspace persistence, and beyond. Extend it yourself with sandboxed WASM plugins — a complete one fits in 15 lines of Rust. Your kakrc works unchanged.
